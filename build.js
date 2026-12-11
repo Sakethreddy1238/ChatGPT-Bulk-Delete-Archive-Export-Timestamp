@@ -111,7 +111,7 @@ function layout(p, body) {
 ${p.path === '/404' ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">\n<meta name="robots" content="index, follow, max-image-preview:large">`}
 <meta name="author" content="${esc(cfg.author)}">
 <meta name="theme-color" content="#050816">
-<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+${cfg.googleSiteVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleSiteVerification)}">\n` : ''}${cfg.bingSiteVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingSiteVerification)}">\n` : ''}<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="${p.article ? 'article' : 'website'}">
 <meta property="og:site_name" content="${esc(cfg.siteName)}">
 <meta property="og:title" content="${esc(p.ogTitle || p.title)}">
@@ -184,6 +184,9 @@ ${indexable.map(p => `  <url><loc>${abs(p.path)}</loc><lastmod>${cfg.lastUpdated
 </urlset>
 `);
 fs.writeFileSync(path.join(DIST, '.nojekyll'), '');
+// Files in src/static/ are copied as-is to the site root (e.g. Google's
+// googleXXXXXXXX.html verification file).
+if (fs.existsSync(path.join(SRC, 'static'))) fs.cpSync(path.join(SRC, 'static'), DIST, { recursive: true, filter: s => path.basename(s) !== 'README.txt' });
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${abs('/sitemap.xml')}\n`);
 fs.writeFileSync(path.join(DIST, 'llms.txt'), `# ${cfg.siteName}\n\n> ${byPath['/'].description}\n\nInstall: ${cfg.storeUrl}\n\n## Guides\n${indexable.map(p => `- [${p.title}](${abs(p.path)}): ${p.description}`).join('\n')}\n`);
 console.log(`built ${pages.length} pages -> dist/`);
