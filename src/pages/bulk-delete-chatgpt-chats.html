@@ -1,0 +1,95 @@
+<!--
+{
+  "path": "/bulk-delete-chatgpt-chats/",
+  "title": "How to Delete Multiple ChatGPT Chats at Once (2026 Guide)",
+  "h1": "How to delete multiple ChatGPT chats at once",
+  "description": "ChatGPT only deletes chats one by one or all at once. Here's how to select exactly the chats you want and bulk delete them in seconds, for free.",
+  "crumb": "Bulk delete ChatGPT chats",
+  "cardTitle": "Bulk delete ChatGPT chats",
+  "cardText": "Tick the chats you want gone and delete them all in one click, or select all and keep just a few.",
+  "cardLink": "Bulk delete guide",
+  "article": true,
+  "published": "2026-12-11",
+  "image": "/assets/img/bulk-delete.webp",
+  "howto": {
+    "name": "How to delete multiple ChatGPT chats at once",
+    "totalTime": "PT1M",
+    "steps": [
+      ["Install the extension", "Add the free ChatGPT Bulk Delete, Archive, Export & Timestamps extension from the Chrome Web Store."],
+      ["Open ChatGPT", "Go to chatgpt.com in Chrome and make sure the chat sidebar is open."],
+      ["Add checkboxes", "Click the extension icon, then click Add Checkboxes. A checkbox appears next to every chat in the sidebar."],
+      ["Select chats", "Tick each chat you want to delete, or click Toggle Checkboxes to select every chat and untick the ones to keep."],
+      ["Bulk delete", "Click Bulk Delete Selected Chats. A progress bar shows the deletion, and the chats disappear from your sidebar."]
+    ]
+  },
+  "faq": [
+    {"q": "Does ChatGPT have a built-in way to delete multiple chats?", "a": "Only partly. You can delete a single chat from its menu, or delete all chats at once from ChatGPT Settings. There is no built-in way to select a specific group of chats and delete them together, which is what this extension adds."},
+    {"q": "How do I delete all ChatGPT chats except a few?", "a": "Click <strong>Add Checkboxes</strong>, then <strong>Toggle Checkboxes</strong> to select every chat. Untick the chats you want to keep and click <strong>Bulk Delete Selected Chats</strong>."},
+    {"q": "Can I undo a bulk delete?", "a": "No. ChatGPT deletes chats permanently and there is no recycle bin. If you are unsure, use <a href=\"/bulk-archive-chatgpt-chats/\">bulk archive</a> instead, or <a href=\"/export-chatgpt-chat-to-pdf/\">export the chats</a> first."},
+    {"q": "How many chats can I delete at once?", "a": "There is no fixed limit. The extension processes many chats in parallel and automatically waits and retries if ChatGPT asks it to slow down, so large clean-ups of hundreds of chats work."},
+    {"q": "Deleted chats came back after I refreshed. Why?", "a": "ChatGPT's sidebar list can take up to a minute to catch up after chats are deleted. The extension keeps deleted chats hidden for a few minutes so they don't flash back. If a chat is still there after a few minutes, it wasn't deleted: select it and try again."},
+    {"q": "Does deleting chats also delete chats in Projects?", "a": "The extension deletes the chats you tick in the sidebar. Chats inside a Project are deleted only if they appear in the sidebar and you select them."}
+  ]
+}
+-->
+<div class="article"><div class="wrap narrow prose">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › Bulk delete ChatGPT chats</nav>
+  <h1>How to delete multiple ChatGPT chats at once</h1>
+  <p class="meta">By {{author}} · Updated {{lastUpdated}} · 4 min read</p>
+
+  <div class="answer"><strong>Short answer:</strong> ChatGPT can delete one chat at a time or every chat at once, but it can't delete a chosen group of chats. Install the free <a href="{{storeUrl}}" rel="noopener" target="_blank">{{siteName}}</a> extension, click <strong>Add Checkboxes</strong>, tick the chats you want gone and click <strong>Bulk Delete Selected Chats</strong>. It takes about a minute.</div>
+
+  <figure><img src="/assets/img/bulk-delete.webp" width="1620" height="850" alt="Selected ChatGPT chats being deleted with a progress bar in the extension popup" fetchpriority="high">
+  <figcaption>Bulk delete in progress: selected chats are removed from the sidebar one after another.</figcaption></figure>
+
+  <h2>Why it's hard to delete several ChatGPT chats</h2>
+  <p>ChatGPT gives you two ways to delete conversations:</p>
+  <ul>
+    <li><strong>One at a time:</strong> hover a chat, click its <kbd>…</kbd> menu, choose Delete and confirm. That's four clicks per chat, so clearing out fifty old chats takes about two hundred clicks.</li>
+    <li><strong>Everything at once:</strong> ChatGPT Settings has an option to delete all chats. That wipes your entire history, including the conversations you still use.</li>
+  </ul>
+  <p>There is nothing in between. You can't tick ten chats and delete just those. This is one of the most requested features on the OpenAI community forum, and until ChatGPT adds it, a browser extension is the practical answer.</p>
+
+  <h2>Step by step: bulk delete ChatGPT chats</h2>
+  <ol class="steps">
+    <li id="step-1"><strong>Install the extension.</strong> Open the <a href="{{storeUrl}}" rel="noopener" target="_blank">Chrome Web Store page</a> and click <em>Add to Chrome</em>. Pin the icon to your toolbar so it's easy to reach.</li>
+    <li id="step-2"><strong>Open ChatGPT.</strong> Go to chatgpt.com and make sure the left sidebar with your chats is open.</li>
+    <li id="step-3"><strong>Add checkboxes.</strong> Click the extension icon, then <strong>Add Checkboxes</strong>. A checkbox appears next to every chat in your sidebar.</li>
+    <li id="step-4"><strong>Select the chats.</strong> Tick each chat you want to delete. To select everything, click <strong>Toggle Checkboxes</strong>: the extension scrolls your sidebar to load older chats and selects them all.</li>
+    <li id="step-5"><strong>Bulk delete.</strong> Click <strong>Bulk Delete Selected Chats</strong>. The button shows the progress, the chats disappear from your sidebar and the checkboxes are cleared when it finishes.</li>
+  </ol>
+
+  <h2>Delete everything except a few chats</h2>
+  <p>This is the clean-up most people actually want: keep the five chats you still use and remove the rest. Click <strong>Toggle Checkboxes</strong> to select every chat, untick the ones you want to keep, then click <strong>Bulk Delete Selected Chats</strong>. Compared with ChatGPT's "delete all" option, nothing you care about is lost.</p>
+
+  <h2>How fast is it?</h2>
+  <p>The extension asks ChatGPT to delete many chats in parallel, the same way ChatGPT's own menu does, instead of clicking through menus one by one. If ChatGPT signals that requests are coming too quickly, the extension waits and retries automatically. If a chat can't be deleted that way, it falls back to using the chat's menu. Large clean-ups of hundreds of chats finish in seconds to a few minutes, depending on your connection.</p>
+
+  <figure><img src="/assets/img/select-chats.webp" width="1620" height="850" loading="lazy" alt="Checkboxes next to each chat in the ChatGPT sidebar with four chats selected">
+  <figcaption>Checkboxes appear next to every chat. Selected chats are highlighted.</figcaption></figure>
+
+  <h2>Delete or archive: which should you use?</h2>
+  <table>
+    <thead><tr><th></th><th>Delete</th><th>Archive</th></tr></thead>
+    <tbody>
+      <tr><td>Removed from the sidebar</td><td class="yes">Yes</td><td class="yes">Yes</td></tr>
+      <tr><td>Can be restored later</td><td class="no">No, permanent</td><td class="yes">Yes, from Settings</td></tr>
+      <tr><td>Best for</td><td>Sensitive or useless chats</td><td>Old chats you might need again</td></tr>
+    </tbody>
+  </table>
+  <p>If you're not sure, <a href="/bulk-archive-chatgpt-chats/">bulk archive</a> is the safer choice. You can always delete archived chats later.</p>
+
+  <div class="note"><strong>Before you delete:</strong> deleted ChatGPT chats can't be recovered. If a conversation has anything you might want later, <a href="/export-chatgpt-chat-to-pdf/">export it to PDF, JSON or TXT</a> first.</div>
+
+  <h2>Troubleshooting</h2>
+  <ul>
+    <li><strong>Checkboxes don't appear:</strong> refresh the ChatGPT tab, make sure the sidebar is open, then click Add Checkboxes again.</li>
+    <li><strong>Chats came back after a refresh:</strong> ChatGPT's sidebar list can lag for up to a minute after a delete. The extension keeps deleted chats hidden for a few minutes, so wait a moment before checking again.</li>
+    <li><strong>Some chats were skipped:</strong> the extension shows how many failed. Select those chats and run Bulk Delete again.</li>
+    <li><strong>The chat you had open was deleted:</strong> the extension takes you to a new chat, because that conversation no longer exists.</li>
+  </ul>
+
+  {{faq}}
+  {{cta}}
+  {{related}}
+</div></div>
